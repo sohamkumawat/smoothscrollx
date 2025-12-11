@@ -1,0 +1,15 @@
+D:\Apps\Projects\smoothscroll\obj\Release\netcoreapp3.1\SmoothScrollX.csprojAssemblyReference.cache
+D:\Apps\Projects\smoothscroll\obj\Release\netcoreapp3.1\SmoothScrollX.csproj.CoreCompileInputs.cache
+D:\Apps\Projects\smoothscroll\obj\Release\netcoreapp3.1\SmoothScrollX.AssemblyInfoInputs.cache
+D:\Apps\Projects\smoothscroll\obj\Release\netcoreapp3.1\SmoothScrollX.AssemblyInfo.cs
+D:\Apps\Projects\smoothscroll\bin\Release\netcoreapp3.1\SmoothScrollX.exe
+D:\Apps\Projects\smoothscroll\bin\Release\netcoreapp3.1\SmoothScrollX.deps.json
+D:\Apps\Projects\smoothscroll\bin\Release\netcoreapp3.1\SmoothScrollX.runtimeconfig.json
+D:\Apps\Projects\smoothscroll\bin\Release\netcoreapp3.1\SmoothScrollX.runtimeconfig.dev.json
+D:\Apps\Projects\smoothscroll\bin\Release\netcoreapp3.1\SmoothScrollX.dll
+D:\Apps\Projects\smoothscroll\bin\Release\netcoreapp3.1\SmoothScrollX.pdb
+D:\Apps\Projects\smoothscroll\bin\Release\netcoreapp3.1\System.Text.Json.dll
+D:\Apps\Projects\smoothscroll\obj\Release\netcoreapp3.1\SmoothScrollX.csproj.CopyComplete
+D:\Apps\Projects\smoothscroll\obj\Release\netcoreapp3.1\SmoothScrollX.dll
+D:\Apps\Projects\smoothscroll\obj\Release\netcoreapp3.1\SmoothScrollX.pdb
+D:\Apps\Projects\smoothscroll\obj\Release\netcoreapp3.1\SmoothScrollX.genruntimeconfig.cache

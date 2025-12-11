@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "7Hkeq2eXc2D1RrlvBXVbjiv5Whu0L1cQiLxx8ZT26yhbmbWIfA3WbnueQSpMSe2ZTD3GaAzBokxl4/IXcX4gdA==",
+  "success": true,
+  "projectFilePath": "D:\\Apps\\Projects\\smoothscroll\\SmoothScrollX.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\soham\\.nuget\\packages\\microsoft.netcore.platforms\\3.1.0\\microsoft.netcore.platforms.3.1.0.nupkg.sha512",
+    "C:\\Users\\soham\\.nuget\\packages\\microsoft.win32.systemevents\\4.7.0\\microsoft.win32.systemevents.4.7.0.nupkg.sha512",
+    "C:\\Users\\soham\\.nuget\\packages\\system.drawing.common\\4.7.0\\system.drawing.common.4.7.0.nupkg.sha512",
+    "C:\\Users\\soham\\.nuget\\packages\\system.text.json\\4.7.2\\system.text.json.4.7.2.nupkg.sha512"
+  ],
+  "logs": []
+}
